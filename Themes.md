@@ -1,0 +1,13 @@
+* light
+* dark
+* red
+* pink
+* purple
+* blue
+* green
+* lightgreen
+* lime
+* yellow
+* amber
+* orange
+* brown
