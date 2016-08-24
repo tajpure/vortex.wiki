@@ -1,4 +1,5 @@
 ## Example
+Open this file by Vortex to learn how to write slides. 
 https://raw.githubusercontent.com/tajpure/vortex/master/docs/Introduction.md
 
 ## Syntax
